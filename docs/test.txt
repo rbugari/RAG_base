@@ -1,0 +1,3 @@
+This is a test file for the rag-push CLI.
+It contains some text that will be chunked and embedded.
+We are testing the end-to-end functionality.
